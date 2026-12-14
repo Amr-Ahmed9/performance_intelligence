@@ -1,0 +1,37 @@
+# Data manipulation
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Statistical analysis
+scipy
+statsmodels
+
+# Machine learning
+scikit-learn
+
+# Data validation
+pandera
+
+# Notebook environment
+jupyterlab
+ipykernel
+
+# Configuration
+python-dotenv
+PyYAML
+
+# Database connectivity
+SQLAlchemy
+psycopg[binary]
+
+# Testing
+pytest
+
+# Code quality
+ruff
+
