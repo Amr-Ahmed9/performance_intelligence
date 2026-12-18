@@ -1,0 +1,29 @@
+.
+├── README.md
+├── config
+├── data
+│   ├── interim
+│   ├── processed
+│   └── raw
+├── docs
+│   ├── decisions_log.md
+│   ├── project_scope.md
+│   └── technical_environment.md
+├── folder_tree.txt
+├── models
+├── notebooks
+│   └── test.ipynb
+├── project_tree.txt
+├── project_tree2.txt
+├── reports
+│   └── figures
+├── requirements.txt
+├── scripts
+│   └── performance_intelligence
+│       └── environment_check.py
+├── src
+│   └── performance_intelligence
+│       └── __init__.py
+└── test
+
+16 directories, 11 files
